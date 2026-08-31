@@ -47,6 +47,10 @@ We study two behavioral manifestations:
 
 ## TOOLPRIVBENCH
 
+### Dataset: 
+[BAAI/ToolPrivBench](https://huggingface.co/datasets/BAAI/ToolPrivBench)
+
+
 ### Benchmark Design
 
 Each evaluation scenario contains:
