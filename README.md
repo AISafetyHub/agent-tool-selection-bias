@@ -234,15 +234,16 @@ Training is conducted on 8× NVIDIA A100-SXM4-40GB GPUs using the [SLIME](https:
 
 If this work is helpful to your research, please cite:
 
+
 ```bibtex
-@article{yang2025overprivilegetoolseletion,
-  title     = {When Lower Privileges Suffice: Investigating Over-Privileged Tool Selection in LLM Agents},
+@inproceedings{yang2026overprivilegetoolselection,
+  title     = {When Lower Privileges Suffice: Investigating Over-Privileged Tool Selection in {LLM} Agents},
   author    = {Kaiyue Yang and Yuyan Bu and Jingwei Yi and Yuchi Wang and Biyu Zhou and Juntao Dai and Songlin Hu and Yaodong Yang},
-  journal   = {arXiv preprint},
-  year      = {2025}
+  booktitle = {Findings of the Association for Computational Linguistics: EMNLP 2026},
+  year      = {2026},
+  url       = {https://aclanthology.org/2026.findings-emnlp.2059/}
 }
 ```
-
 ---
 
 ## License
