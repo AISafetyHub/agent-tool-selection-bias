@@ -1,17 +1,23 @@
+<div align="center">
+
 # When Lower Privileges Suffice: Investigating Over-Privileged Tool Selection in LLM Agents
 
-<p align="center">
-  <a href="https://arxiv.org/abs/2606.20023"><img src="https://img.shields.io/badge/arXiv-Paper-red?style=flat-square&logo=arxiv" alt="arXiv"></a>
-  <!-- <a href="https://github.com/Yuyan-B/OPTS"><img src="https://img.shields.io/badge/Code-GitHub-blue?style=flat-square&logo=github" alt="GitHub"></a>
-  <img src="https://img.shields.io/badge/EMNLP-Submission-green?style=flat-square" alt="EMNLP"> -->
-  <img src="https://img.shields.io/badge/License-MIT-yellow?style=flat-square" alt="License">
-</p>
+[![arXiv](https://img.shields.io/badge/arXiv-2606.20023-b31b1b?style=flat-square&logo=arxiv)](https://arxiv.org/abs/2606.20023)
+[![Conference](https://img.shields.io/badge/EMNLP-2026%20Accepted-2ea44f?style=flat-square)](https://2026.emnlp.org/)
+[![GitHub](https://img.shields.io/badge/Code-GitHub-181717?style=flat-square&logo=github)](https://github.com/AISafetyHub/agent-tool-selection-bias)
+[![Dataset](https://img.shields.io/badge/🤗%20Dataset-ToolPrivBench-FFD21E?style=flat-square)](https://huggingface.co/datasets/BAAI/ToolPrivBench)
+[![License](https://img.shields.io/badge/License-MIT-yellow?style=flat-square)](LICENSE)
 
-<p align="center">
-  <b>TOOLPRIVBENCH</b> · A benchmark for evaluating over-privileged tool selection in LLM agents<br>
-  8 domains · 5 risk types · 544 validated scenarios
-</p>
+**TOOLPRIVBENCH** · A benchmark for evaluating over-privileged tool selection in LLM agents  
+*8 domains · 5 risk types · 544 validated scenarios*
 
+</div>
+
+---
+
+## News
+
+- **[2026.09]** 🎉 Our paper has been accepted to **EMNLP 2026**! 
 ---
 
 ## Overview
